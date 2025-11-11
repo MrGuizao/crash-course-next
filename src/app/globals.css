@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+:root {
+  --background: #ffffff;
+  --foreground: #171717;
+  --font-geist-sans: 'Inter', sans-serif;
+  /* Adicionei fontes reais */
+  --font-geist-mono: 'Monaco', monospace;
+  /* Adicionei fontes reais */
+}
+
+@theme inline {
+  /* CONFIGURAÇÃO PRINCIPAL */
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-family-sans: var(--font-geist-sans);
+  --font-family-mono: var(--font-geist-mono);
+}
+
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0a0a0a;
+    --foreground: #ededed;
+  }
+}
+
+body {
+  background: var(--background);
+  color: var(--foreground);
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+@layer components {
+  button {
+    background-color: #252b75;
+    border-radius: 4px;
+    color: white;
+    font-size: 18px;
+    padding: 4px 16px;
+    cursor: pointer;
+
+  }
+}
