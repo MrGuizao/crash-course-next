@@ -14,7 +14,6 @@ export default function UsersList() {
     fetch('https://jsonplaceholder.typicode.com/users')
       .then(res => res.json())
       .then(data => setUsers(data))
-      // .then(setUsers);
   }, []);
 
   return (
@@ -25,7 +24,7 @@ export default function UsersList() {
         {users.map(user => (
           <Link
             key={user.id}
-            href={`/users/${user.id}`}
+            href={`/hooks/useEffect/sample01/${user.id}`}
             className="p-4 border border-gray-300 rounded-lg text-blue-600 text-center bg-white hover:bg-blue-50 hover:shadow-md transition-all duration-200"
           >
             {user.name} (ID: {user.id})

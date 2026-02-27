@@ -9,8 +9,10 @@ export default function Header() {
          </h1>
          <nav>
             <ul className='flex'>
-               <li className='mx-1'><Link href={'/users'}>Fetch App</Link></li>
-               <li className='mx-1'><Link href={'/todoapp'}>Todo App</Link></li>
+               <li className='mx-2'><Link href={'/hooks/useEffect/sample01'}>Fetch App</Link></li>
+               <li className='mx-2'><Link href={`/hooks/useState/todoapp1`}>Use State</Link></li>
+               <li className='mx-2'><Link href={`/hooks/useContext/sample01`}>UseContext</Link></li>
+               <li className='mx-2'><Link href={`/hooks/useContext/sample02`}>UseContext 2</Link></li>
             </ul>
          </nav>
       </header>

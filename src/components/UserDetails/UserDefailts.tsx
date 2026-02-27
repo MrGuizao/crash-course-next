@@ -124,4 +124,4 @@ const UserDetails = ({ userId }: UserDetailsProps) => {
    );
 };
 
-export default UserDetails;
+export default UserDetails;pega o numero e a data de aniversario dela amanha e adiciona no grupo do whats

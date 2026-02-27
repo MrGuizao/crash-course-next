@@ -12,7 +12,7 @@ export default function page() {
    const [tasks, setTasks] = useState<Todo>({
       id: null,
       name: '',
-      isCompleted: false
+      isCompleted: false,
    });
 
    const handleSubmit = (e: React.FormEvent<HTMLFormElement>): void => {
